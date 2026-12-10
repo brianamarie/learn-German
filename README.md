@@ -17,6 +17,8 @@ Resources for learning German online and for free.
 
 ### Online Content
 - [Gutenberg Project](http://gutenberg.spiegel.de/)
+- [Library of Alexandria – Learn German](https://libraryofalexandria.com/pages/learn-german)
+  - Classic books to read and listen to in German, side by side with English; Easy to Challenging; free preview of every book
 
 ### YouTube/Video
 - [German 101](https://www.youtube.com/user/germanpod101)
